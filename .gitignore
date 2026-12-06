@@ -1,0 +1,24 @@
+# Environments & secrets
+venv/
+.env
+.env.*
+!.env.example
+
+# Python & test/evaluation artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional local runtime logs/DB (keep if you want to submit sample DB/report)
+# database/*.db
+# logs/*.log
+# evaluation/eval_report.json
