@@ -402,11 +402,12 @@ Potential future enhancements include:
 ## 📸 Application Screenshots
 
 ### Dashboard
-![Sahulat AI Dashboard](screenshots/Sahulat pic1.png)
+![Sahulat AI Dashboard](screenshots/sahulat_pic1.png)
 
-### Providers Page
-![Sahulat AI Providers](screenshots/Sahulat pic2.png)(screenshots/Sahulat pic3.png)
+### Providers & Bookings
+![Sahulat AI Bookings](screenshots/sahulat_pic2.png)
 
+![Sahulat AI Agent Monitoring](screenshots/sahulat_pic3.png)
 
 ## 🎯 Project Goals
 
