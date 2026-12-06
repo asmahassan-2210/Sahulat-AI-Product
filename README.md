@@ -433,6 +433,12 @@ Sahulat AI is an educational hackathon prototype developed using synthetic data.
 
 ---
 
+# Sahulat AI — Your Everyday Service Concierge
+
+**Live Demo:** [Open Sahulat AI Application](https://sahulat-ai-appuct-omeaujysmdeaaanxb8dkjq.streamlit.app/)
+
+Sahulat AI is an AI-powered multi-agent service concierge designed to help users discover services, find providers, check availability, and manage bookings through an intelligent conversational interface.
+
 **Built with Python, LangGraph, Gemini AI, Streamlit and SQLite.**
 
 🏠 *Sahulat AI — Making Everyday Services Smarter.*
