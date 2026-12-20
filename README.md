@@ -432,6 +432,7 @@ FemHack 2026 — Final Hackathon
 Sahulat AI is an educational hackathon prototype developed using synthetic data. It is not a production-ready healthcare, financial, or service-booking platform. All payment operations are simulated, and healthcare functionality is limited to appointment coordination rather than medical diagnosis or treatment advice.
 
 ---
+*Deployed live on Streamlit Community Cloud.*
 
 # Sahulat AI — Your Everyday Service Concierge
 
