@@ -6,6 +6,7 @@ Sahulat AI is an intelligent multi-agent service concierge designed to simplify 
 
 The system uses **LangGraph** for multi-agent orchestration, **Google Gemini** for natural language understanding, **Streamlit** for the interactive dashboard, and **SQLite** for persistent data storage.
 
+**Live Demo:** [Open Sahulat AI Application](https://sahulat-ai-appuct-omeaujysmdeaaanxb8dkjq.streamlit.app/)
 ---
 
 ## 🎯 Project Overview
@@ -435,8 +436,6 @@ Sahulat AI is an educational hackathon prototype developed using synthetic data.
 *Deployed live on Streamlit Community Cloud.*
 
 # Sahulat AI — Your Everyday Service Concierge
-
-**Live Demo:** [Open Sahulat AI Application](https://sahulat-ai-appuct-omeaujysmdeaaanxb8dkjq.streamlit.app/)
 
 Sahulat AI is an AI-powered multi-agent service concierge designed to help users discover services, find providers, check availability, and manage bookings through an intelligent conversational interface.
 
